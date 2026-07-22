@@ -41,7 +41,7 @@
         <img height="180" src="https://github-readme-stats.vercel.app/api?username=dev-cai&show_icons=true&hide_border=true" alt="GitHub Stats" />
       </td>
       <td align="center">
-        <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-cai&layout=compact&hide_border=true" alt="Top Languages" />
+        <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dev-cai&theme=default" alt="Top Languages" />
       </td>
     </tr>
   </table>
