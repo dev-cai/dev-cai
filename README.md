@@ -38,7 +38,7 @@
   <table>
     <tr>
       <td align="center">
-        <img height="180" src="https://github-readme-stats.vercel.app/api?username=dev-cai&show_icons=true&hide_border=true" alt="GitHub Stats" />
+        <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dev-cai&theme=default" alt="GitHub Stats" />
       </td>
       <td align="center">
         <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dev-cai&theme=default" alt="Top Languages" />
