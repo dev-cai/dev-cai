@@ -45,6 +45,10 @@
       </td>
     </tr>
   </table>
+  <a href="https://github.com/zeoak9297/KiroSwitchManager">
+    <img src="https://img.shields.io/github/stars/zeoak9297/KiroSwitchManager?style=for-the-badge&logo=github&label=KiroSwitchManager%20Stars" alt="KiroSwitchManager Stars" />
+  </a>
+  <br />
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dev-cai&theme=github-compact&hide_border=true&area=true" alt="Activity Graph" />
 </div>
 
