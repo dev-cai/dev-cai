@@ -35,9 +35,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/dev-cai/Foodie">Foodie</a></h3>
-      <p>基于 Spring Boot 与 Vue 3 的前后端分离在线点餐平台，覆盖用户、订单与管理端业务。</p>
-      <img src="https://img.shields.io/badge/Spring%20Boot-Vue%203-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot and Vue 3" />
+      <h3><a href="https://github.com/dev-cai/milk-tea">Milk Tea</a></h3>
+      <p>基于 uni-app、Vue 3 与 Spring Boot 3 的奶茶点单应用，支持微信小程序、H5 和移动端。</p>
+      <img src="https://img.shields.io/badge/uni--app-Vue%203-2B9939?style=flat-square&logo=vuedotjs&logoColor=white" alt="uni-app and Vue 3" />
     </td>
     <td width="50%" valign="top">
       <h3>Current Focus</h3>
