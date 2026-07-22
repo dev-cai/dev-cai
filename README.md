@@ -1,39 +1,56 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&width=520&lines=Hi%2C%20I'm%20dev-cai;Software%20Engineering%20%7C%20Backend%20%7C%20AI%20Engineering&center=true&size=24" alt="Typing SVG" />
+  <h1>Hi, I'm dev-cai 👋</h1>
+  <p>Backend Development · AI Engineering · Open Source</p>
+  <p>专注于构建稳定、清晰、可维护的软件系统，并持续探索 AI 工程实践。</p>
 </div>
 
 ---
 
-### About Me
-专注于软件工程、后端开发与 AI 工程实践，持续打磨工程化能力，关注可维护、可扩展且能落地的技术方案。
-
----
-
 ### Tech Stack
+
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,cpp,java,pytorch,git,docker,linux,vim,pycharm,mysql" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=python,c,cpp,java,pytorch,git,docker,linux,vim,pycharm,mysql" alt="Python, C, C++, Java, PyTorch, Git, Docker, Linux, Vim, PyCharm and MySQL" />
   </a>
 </p>
 
 ---
 
-### Current Focus
-- 构建稳定、清晰、可维护的后端服务与工程化项目。
-- 学习并实践 AI 应用开发、模型训练与数据处理流程。
-- 重视代码质量、问题定位、文档沉淀与持续迭代。
+### Featured Projects
 
----
-
-### What I Care About
-- Engineering fundamentals: data structures, operating systems, databases, and computer networks.
-- Backend development: API design, database modeling, service reliability, and performance optimization.
-- AI engineering: PyTorch, model experimentation, data pipelines, and practical AI applications.
-- Developer workflow: Git, Docker, Linux, testing, automation, and readable documentation.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zeoak9297/KiroSwitchManager">KiroSwitchManager</a></h3>
+      <p>跨平台 Kiro IDE 多账号管理工具，内置兼容 Claude / OpenAI API 格式的本地代理服务。</p>
+      <a href="https://github.com/zeoak9297/KiroSwitchManager">
+        <img src="https://img.shields.io/github/stars/zeoak9297/KiroSwitchManager?style=flat-square&logo=github&label=Stars" alt="KiroSwitchManager Stars" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/dev-cai/Nora">Nora</a></h3>
+      <p>Navigate · Observe · Review · Agent，一个基于 Agentic RAG 的求职决策智能体。</p>
+      <img src="https://img.shields.io/badge/Python-Agentic%20RAG-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python and Agentic RAG" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/dev-cai/Foodie">Foodie</a></h3>
+      <p>基于 Spring Boot 与 Vue 3 的前后端分离在线点餐平台，覆盖用户、订单与管理端业务。</p>
+      <img src="https://img.shields.io/badge/Spring%20Boot-Vue%203-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot and Vue 3" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>Current Focus</h3>
+      <p>后端服务、Agentic AI、数据处理流水线，以及可测试、可维护的工程实践。</p>
+      <img src="https://img.shields.io/badge/Building-Reliable%20Software-0969DA?style=flat-square" alt="Building reliable software" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### GitHub Stats
+
 <div align="center">
   <table>
     <tr>
@@ -45,15 +62,11 @@
       </td>
     </tr>
   </table>
-  <a href="https://github.com/zeoak9297/KiroSwitchManager">
-    <img src="https://img.shields.io/github/stars/zeoak9297/KiroSwitchManager?style=for-the-badge&logo=github&label=KiroSwitchManager%20Stars" alt="KiroSwitchManager Stars" />
-  </a>
-  <br />
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dev-cai&theme=github-compact&hide_border=true&area=true" alt="Activity Graph" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=160&section=footer" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=90&section=footer" alt="Footer" />
 </div>
